@@ -1,0 +1,571 @@
+video {
+	height: 100%;
+	width: 100%;
+	position: absolute;
+	z-index: -2;
+	object-fit: cover;
+}
+#vdioGradient {
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	background: linear-gradient(to top, rgb(9, 9, 9), rgb(73, 70, 70));
+	z-index: -1;
+	opacity: 0.9;
+}
+
+.hero,
+.feature,
+.service,
+.download-section,
+.apps,
+.benefits {
+	width: 100vw;
+	height: 100vh;
+}
+.hero {
+	height: 100vh;
+}
+.heroContent {
+	color: #f1f1f1;
+	width: 700px;
+	height: 500px;
+	gap: 40px;
+	text-align: center;
+}
+
+#hero-p {
+	font-size: 25px;
+}
+#hero-h1 {
+	font-size: 40px;
+	font-weight: 600;
+}
+.zomatoLogo {
+	width: 170px;
+}
+
+/* end */
+
+/* feature section */
+.feature {
+	background: url('../assets/pinkLayer2.png') no-repeat left center,
+		url('../assets/pinkLayer.png') no-repeat right center;
+	background-size: contain, contain, cover;
+}
+.featureContent {
+	text-align: center;
+	gap: 20px;
+}
+#feature-p,
+#service-p {
+	font-size: 22px;
+}
+#feature-h1,
+#service-h1 {
+	font-size: 50px;
+	color: rgb(232, 89, 89);
+	font-weight: 600;
+}
+.food {
+	position: absolute;
+	width: 120px;
+	transition: transform 0.3s ease;
+}
+.food-images {
+	position: relative;
+	top: 0;
+	left: 0;
+	width: 32%;
+	height: 100%;
+}
+
+.food:hover {
+	transform: scale(1.1);
+}
+
+.burger {
+	top: 50%;
+	left: 40%;
+
+	width: 200px;
+}
+
+.pizza {
+	bottom: 20%;
+	right: 25%;
+	width: 200px;
+}
+
+.momo {
+	top: 10%;
+	right: 35%;
+	width: 190px;
+}
+
+.tomato {
+	top: 30%;
+	right: 20%;
+	width: 50px;
+}
+.tomato2 {
+	bottom: 30%;
+	left: 15%;
+	width: 40px;
+}
+.leaf {
+	top: 10%;
+	right: 20%;
+	width: 50px;
+}
+
+/* end  */
+
+/* service section / */
+.service {
+	gap: 20px;
+	background: linear-gradient(to bottom, rgb(250, 233, 238), rgba(251, 251, 249, 0.922));
+}
+.service-text {
+	display: flex;
+	flex-direction: column;
+	text-align: center;
+	gap: 10px;
+}
+.serviceFeatures {
+	display: flex;
+	justify-content: space-between;
+	flex-wrap: wrap;
+	gap: 10px;
+	align-items: center;
+	width: 100%;
+}
+
+.mobilebg2 {
+	background: url('../assets/mobilebg.png') no-repeat center;
+	background-size: contain;
+	width: 200px;
+	height: 300px;
+	display: flex;
+	flex-direction: column;
+	justify-content: end;
+	align-items: center;
+	text-align: center;
+}
+.calender {
+	width: 160px;
+	height: 150px;
+	box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+	border-radius: 20px;
+}
+.minicard {
+	width: 100px;
+	height: 100px;
+	box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+	border-radius: 20px;
+	display: flex;
+	flex-direction: column;
+	margin: 10px;
+}
+/* end  */
+
+/* app section  */
+.apps {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	padding: 50px;
+	gap: 40px;
+}
+
+#eternal-container {
+	display: flex;
+	flex-direction: column;
+	gap: 20px;
+	justify-content: center;
+	align-items: center;
+}
+.eternal-logo {
+	width: 260px;
+}
+#eternal-p {
+	font-size: 25px;
+	text-align: center;
+}
+.apps-cards {
+	display: flex;
+	justify-content: space-around;
+	gap: 9px;
+	text-align: center;
+	width: 100%;
+	flex-wrap: w;
+}
+.apps-p {
+	text-align: center;
+}
+.apps-logo {
+	width: 150px;
+	border-radius: 30px;
+}
+.col {
+	height: 300px;
+	width: 320px;
+}
+.card {
+	box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+	transition: 0.3s;
+	padding: 30px 45px;
+	border-radius: 30px;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	transition: transform 0.3s ease, box-shadow 0.3s ease;
+	width: 200px;
+}
+#card1 {
+	border: 3px solid rgb(247, 186, 186);
+	background-color: rgb(242, 201, 201);
+}
+#card2 {
+	border: 3px solid rgb(247, 247, 159);
+	background-color: lightyellow;
+}
+#card3 {
+	border: 3px solid rgb(197, 197, 248);
+	background-color: lavender;
+}
+#card4 {
+	border: 3px solid rgb(248, 196, 196);
+	background-color: rgb(255, 226, 226);
+}
+.card h1 {
+	text-align: center;
+}
+#arrow {
+	color: rgb(227, 111, 111);
+	font-weight: bold;
+	font-size: 20px;
+	margin-left: 5px;
+	transition: transform 0.3s ease;
+	cursor: pointer;
+}
+
+#arrow:hover {
+	transform: translateX(5px);
+}
+.card-link {
+	text-decoration: none;
+	color: inherit;
+	cursor: pointer;
+}
+
+.card-link .card:hover {
+	transform: scale(1.03);
+	transition: 0.3s ease;
+	cursor: pointer;
+}
+.card:hover {
+	transform: translateY(-5px);
+	box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+/* ended  */
+
+/* benefits section  */
+
+.benefits {
+	background: url('../assets/blackbg1.png') no-repeat left center,
+		url('../assets/blackbg2.png') no-repeat right center, black;
+	background-size: contain;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	mask: radial-gradient(53% 100px at top, transparent 100%, black),
+		radial-gradient(53% 100px at bottom, transparent 100%, black);
+	mask-composite: intersect;
+}
+.benefits-contents {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 20px;
+}
+.gold {
+	width: 310px;
+}
+#b-p {
+	text-align: center;
+	color: #ceb424;
+	font-size: larger;
+}
+
+.bottom {
+	bottom: 20%;
+	right: 25%;
+	width: 200px;
+}
+
+.right {
+	top: 10%;
+	right: 35%;
+	width: 190px;
+}
+
+.left {
+	top: 30%;
+	right: 20%;
+	width: 50px;
+}
+#b-span {
+	text-align: center;
+	color: #ffffff;
+	font-size: 40px;
+}
+.benefit-pics {
+	border-radius: 30px;
+	width: 80px;
+}
+.benefit-col {
+	display: flex;
+	flex-direction: row;
+	gap: 40px;
+}
+.b-col {
+	display: flex;
+	flex-direction: row;
+	gap: 10px;
+	align-items: center;
+}
+.benefits h2 {
+	color: #ffffff;
+	font: 20px;
+}
+.benefits p {
+	color: #ceb424;
+	font-size: large;
+}
+.b-div {
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+}
+/* ended  */
+
+/* dwnld section */
+
+.download-container {
+	border: 3px solid pink;
+	background: linear-gradient(to top, rgb(242, 212, 221), rgba(251, 251, 249, 0.922));
+	border-radius: 40px;
+	gap: 30px;
+	width: 88%;
+}
+.download-left {
+	width: 450px;
+	height: 500px;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	gap: 30px;
+}
+#appDownload-p {
+	font-size: larger;
+}
+.download-right {
+	width: 450px;
+	height: 500px;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: end;
+}
+.mobilebg {
+	background: url('../assets/mobilebg.png') no-repeat center;
+	background-size: contain;
+	width: 300px;
+	height: 300px;
+	display: flex;
+	justify-content: center;
+	align-items: end;
+}
+
+.qrcode {
+	width: 250px;
+}
+.store {
+	display: flex;
+	gap: 2px;
+}
+
+/* end  */
+.footer {
+	background-color: black;
+	padding: 150px 120px;
+	display: flex;
+	justify-content: center;
+	color: white;
+}
+.footer-container {
+	width: 850px;
+	display: flex;
+	flex-direction: column;
+	gap: 35px;
+}
+.footer-links a {
+	text-decoration: none;
+	font-size: large;
+}
+.footer-links {
+	display: flex;
+	gap: 25px;
+}
+.footer-col {
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+}
+.socialLinks {
+	width: 20px;
+	height: 18px;
+	border-radius: 50%;
+	margin: 2px;
+}
+.footer-p,
+.footer-links a {
+	color: gray;
+}
+.footer-p {
+	border-top: 1px solid gray;
+	padding-top: 19px;
+	font-size: small;
+}
+.appdownload {
+	width: 200px;
+	height: 60px;
+}
+
+@media (max-width: 768px) {
+	.serviceFeatures {
+		align-items: center;
+		justify-content: center;
+	}
+
+	.mobilebg2 {
+		display: none;
+	}
+	.minicard {
+		width: 50px;
+		height: 70px;
+	}
+	.apps-cards {
+		display: flex;
+		flex-wrap: wrap;
+	}
+	.food-images {
+		display: none;
+	}
+
+	.card {
+		width: 20%;
+		align-items: center;
+	}
+
+	.apps-logo {
+		width: 50px;
+	}
+	.apps-p {
+		font-size: small;
+	}
+	.appcol {
+		display: flex;
+		flex-direction: row;
+		height: 200px;
+	}
+
+	.store {
+		flex-direction: column;
+		align-items: center;
+		gap: 10px;
+		width: 100px;
+	}
+	.download-container {
+		width: 50%;
+		height: 70%;
+	}
+
+	.mobilebg {
+		display: none;
+	}
+	.dow,
+	#appDownload-p {
+		font-size: 20px;
+	}
+
+	.qrcode {
+		width: 100px;
+	}
+	.footer {
+		padding: 50px 20px;
+	}
+	.check,
+	#arrow {
+		font-size: 1px;
+	}
+	.footer-links {
+		flex-direction: row;
+	}
+}
+
+@media (max-width: 480px) {
+	.food {
+		width: 50px;
+	}
+	.food-images {
+		display: none;
+	}
+
+	.card {
+		width: 30%;
+		margin-bottom: 20px;
+		height: 50%;
+	}
+	.appcol {
+		display: none;
+	}
+
+	.minicard {
+		width: 50px;
+		height: 50px;
+		margin: 10px;
+	}
+	.serviceCol {
+		display: flex;
+		flex-direction: row;
+	}
+	.mobilebg2Col {
+		display: none;
+	}
+
+	.calender {
+		width: 100px;
+		height: 90px;
+	}
+	.dowload-container {
+		width: 100%;
+		text-align: center;
+	}
+	.dowload-left {
+		width: 50%;
+		height: 40px;
+	}
+	.mobilebg {
+		width: 200px;
+		height: 200px;
+	}
+	.qrcode {
+		width: 150px;
+	}
+}
